@@ -26,7 +26,27 @@ To build a C program that prints integer, float,character, and string literals o
 ### Step 4: 
    Stop
 # Program:
+#include <stdio.h>
+
+int main()
+{
+    // Integer literal
+    printf("Integer literal   : %d\t Size: %zu bytes\n", 10, sizeof(10));
+
+    // Float literal (3.14 is a double by default in C; 3.14f would be a float)
+    printf("Float literal     : %f\t Size: %zu bytes\n", 3.14, sizeof(3.14));
+
+    // Character literal (in C, 'A' is of type int)
+    printf("Character literal : %c\t Size: %zu bytes\n", 'A', sizeof('A'));
+
+    // String literal (size includes the '\0' null terminator)
+    printf("String literal    : %s\t Size: %zu bytes\n", "Hello C", sizeof("Hello C"));
+
+    return 0;
+}
 # Output:
+<img width="1546" height="626" alt="Screenshot 2026-12-13 123728" src="https://github.com/user-attachments/assets/eb9c9084-dacd-4aef-942f-be21446da571" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -57,7 +77,22 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 6:  
   Stop
 # Program:
+#include <stdio.h>
+
+#define PI 3.14159          // Macro constant
+
+int main()
+{
+    const int DAYS = 7;     // Constant variable
+
+    printf("Value of PI (macro constant)    : %f\n", PI);
+    printf("Value of DAYS (constant variable): %d\n", DAYS);
+
+    return 0;
+}
 # Output:
+<img width="1428" height="606" alt="Screenshot 2026-12-13 124331" src="https://github.com/user-attachments/assets/aa9528f2-eeb8-4e2a-affc-cac0000c0da6" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -81,8 +116,27 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 5:    
    Stop
 # Program:
+#include <stdio.h>
+
+int main()
+{
+    int a = 25;
+    float b = 3.14f;
+    double c = 2.718281828;
+    char d = 'Z';
+
+    printf("Integer (int)      : %d\n", a);
+    printf("Float (float)      : %f\n", b);
+    printf("Double (double)    : %lf\n", c);
+    printf("Character (char)   : %c\n", d);
+
+    return 0;
+}
 # Output:
+<img width="1393" height="670" alt="Screenshot 2026-12-13 124727" src="https://github.com/user-attachments/assets/9f542453-7473-4993-98a3-76f643253deb" />
+
 # Result: 
+Thus, the program was implemented and executed successfully, and the required output was obtained.
 
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd
 # IAPR-1- Module 1 - FoC
@@ -120,7 +174,46 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+#include <stdio.h>
+
+int main()
+{
+    int a, b;
+
+    printf("Enter two integers: ");
+    scanf("%d %d", &a, &b);
+
+    // Arithmetic operations
+    printf("\n--- Arithmetic Operations ---\n");
+    printf("Sum        (a + b) = %d\n", a + b);
+    printf("Difference (a - b) = %d\n", a - b);
+    printf("Product    (a * b) = %d\n", a * b);
+
+    if (b != 0)
+    {
+        printf("Quotient   (a / b) = %d\n", a / b);
+        printf("Remainder  (a %% b) = %d\n", a % b);
+    }
+    else
+    {
+        printf("Division and remainder are not possible when b = 0\n");
+    }
+
+    // Bitwise operations
+    printf("\n--- Bitwise Operations ---\n");
+    printf("AND         (a & b)  = %d\n", a & b);
+    printf("OR          (a | b)  = %d\n", a | b);
+    printf("XOR         (a ^ b)  = %d\n", a ^ b);
+    printf("Left shift  (a << b) = %d\n", a << b);
+    printf("Right shift (a >> b) = %d\n", a >> b);
+    printf("NOT of a    (~a)     = %d\n", ~a);
+    printf("NOT of b    (~b)     = %d\n", ~b);
+
+    return 0;
+}
 # Output:
+<img width="1372" height="1086" alt="Ex4_program_and_output" src="https://github.com/user-attachments/assets/27b553d8-8e9a-4e54-a9b1-fafa9e66672b" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -165,7 +258,29 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+#include <stdio.h>
+
+int main()
+{
+    char ch;
+
+    printf("Enter a character: ");
+    scanf("%c", &ch);
+
+    // Nested ternary operator
+    (ch >= '0' && ch <= '9') ? printf("%c is a Digit\n", ch) :
+    ((ch >= 'a' && ch <= 'z') || (ch >= 'A' && ch <= 'Z')) ?
+        ((ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u' ||
+          ch == 'A' || ch == 'E' || ch == 'I' || ch == 'O' || ch == 'U') ?
+            printf("%c is a Vowel\n", ch) :
+            printf("%c is a Consonant\n", ch)) :
+        printf("%c is a Special Symbol\n", ch);
+
+    return 0;
+}
 # Output:
+<img width="1317" height="687" alt="Ex5_program_and_all_outputs" src="https://github.com/user-attachments/assets/548a8769-671c-47a3-86dc-1a70b142cf1a" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
